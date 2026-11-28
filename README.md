@@ -1,6 +1,9 @@
 # EdenAI Revit Add-in
 
-Installers for the EdenAI Revit Add-in. This repository holds downloads only.
+**EdenAI** is an AI assistant inside Autodesk Revit. Tell it in plain words what you need, and it does the work in your model:
+ask questions about the model, run tasks, save them and use them again, and tidy your tags with Smart Tags.
+
+This repository holds the installers only.
 
 ## Latest versions
 
